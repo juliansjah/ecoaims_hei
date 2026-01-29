@@ -1,0 +1,78 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5053
+  },
+  "api": {
+    "user": "admin",
+    "pass": "admin123"
+  },
+  "edge": {
+    "edge_device_url": "http://192.168.1.100:5001",
+    "user": "edge_user",
+    "pass": "edge_pass"
+  },
+  "paths": {
+    "energy_data_dir": "2_data/1_raw",
+    "profil_export_dir": "exports_profil"
+  },
+  "energy": {
+    "demand_csv": "D_2006_2024.csv",
+    "supply_csv": "S_2006_2024.csv",
+    "pv_capacity_kwp": 100.0,
+    "grid_tariff": 1467.0,
+    "battery_capacity_kwh": 13.5,
+    "battery_max_power_kw": 5.0
+  },
+  "wind_turbine": {
+    "enabled": false,
+    "capacity_kw": 0.0,
+    "rated_speed_ms": 0.0
+  },
+  "thermal": {
+    "target_temp_min": 23.0,
+    "target_temp_max": 26.0,
+    "safe_temp_min": 18.0,
+    "safe_temp_max": 32.0,
+    "dew_margin": 2.0
+  },
+  "physics": {
+    "R": 0.005,
+    "C": 6000000.0,
+    "UA": 2500.0
+  },
+  "optimization": {
+    "horizon_hours": 24,
+    "interval_minutes": 60
+  },
+  "rl": {
+    "enabled": false
+  },
+  "model": {
+    "model_update_frequency_hours": 168,
+    "concept_drift_threshold": 0.15
+  },
+  "advanced": {
+    "enable_rl": false,
+    "enable_multi_objective": true,
+    "enable_distributed": false
+  },
+  "hvac": {
+    "t_min": 23.0,
+    "t_max": 26.0,
+    "t_safe_min": 18.0,
+    "t_safe_max": 32.0,
+    "UA": 200.0,
+    "R": 0.1,
+    "C": 2000000.0,
+    "dew_margin": 2.0
+  },
+  "alerts": {
+    "thresholds": {
+      "temperature_high": 28.0,
+      "temperature_low": 20.0,
+      "humidity_high": 80.0,
+      "dew_point_risk": 2.0
+    }
+  }
+}

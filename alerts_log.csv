@@ -1,0 +1,7 @@
+timestamp,alert_key,severity,message,metric_max_temp,metric_demand_error,metric_dew_risk_count
+2026-01-25T00:56:59.242729,temp_high,critical,Max zone temperature 342029.12°C,342029.1188603015,139.2190386083491,18
+2026-01-25T00:56:59.243934,demand_error_high,critical,Demand RMSE 139.22,342029.1188603015,139.2190386083491,18
+2026-01-25T00:56:59.244958,dew_risk,critical,Dew-point risk flags 18,342029.1188603015,139.2190386083491,18
+2026-01-25T01:03:27.029669,temp_high,critical,Max zone temperature 489437.41°C,489437.4140343543,214.572997172452,21
+2026-01-25T01:03:27.032193,demand_error_high,critical,Demand RMSE 214.57,489437.4140343543,214.572997172452,21
+2026-01-25T01:03:27.033470,dew_risk,critical,Dew-point risk flags 21,489437.4140343543,214.572997172452,21
